@@ -27,29 +27,29 @@ As you can see, the name of you MyModel properties are exactly the same than the
 
 Now, you develop the structure to send the parameter values to your stored procedure:
 
-`public class MyRepository
-{
-    public List<MyProductModel> GetAllMyProducts()
-    {
-            private List<Generic> _generic;
-            _generic = new List<Generic>
-                                {
-                                    new Generic
-                                        {
-                                            Key = "@phase", Type = SqlDbType.Int, Value = "207"
-                                        },
-                                    new Generic
-                                        {
-                                            Key = "@state", Type = SqlDbType.Text, Value = "Active"
-                                        },
-                                    new Generic
-                                        {
-                                            Key = "@minprice", Type = SqlDbType.Decimal, Value = 1.5
-                                        }
-                                };        
-            return DataReaderT.ReadStoredProceadures<MyProductModel>(MyDbContextInstance, "dbo.GetAllTheProducts", _generic);
-    }
-}`
+`public class MyRepository`
+`{`
+    `public List<MyProductModel> GetAllMyProducts()`
+    `{`
+            `private List<Generic> _generic;`
+            `_generic = new List<Generic>`
+                                `{`
+                                    `new Generic`
+                                        `{`
+                                            `Key = "@phase", Type = SqlDbType.Int, Value = "207"`
+                                        `},`
+                                    `new Generic`
+                                        `{`
+                                            `Key = "@state", Type = SqlDbType.Text, Value = "Active"`
+                                        `},`
+                                    `new Generic`
+                                        `{`
+                                            `Key = "@minprice", Type = SqlDbType.Decimal, Value = 1.5`
+                                        `}`
+                                `};        `
+            `return DataReaderT.ReadStoredProceadures<MyProductModel>(MyDbContextInstance, "dbo.GetAllTheProducts", _generic);`
+    `}`
+`}`
 
 
 **DataReaderT.ReadStoredProcedures takes 3 parameters:**
