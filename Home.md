@@ -32,7 +32,6 @@ Now, you develop the structure to send the parameter values to your stored proce
     public List<MyProductModel> GetAllMyProducts()
     {
             private List<Generic> _generic;
-
             _generic = new List<Generic>
                                 {
                                     new Generic
@@ -47,8 +46,7 @@ Now, you develop the structure to send the parameter values to your stored proce
                                         {
                                             Key = "@minprice", Type = SqlDbType.Decimal, Value = 1.5
                                         }
-                                };
-        
+                                };        
             return DataReaderT.ReadStoredProceadures<MyProductModel>(MyDbContextInstance, "dbo.GetAllTheProducts", _generic);
     }
 }`
