@@ -6,12 +6,11 @@ Just now, the data types verified are:
 `Int16, Int32, Int34, string, date, datetime and bit.`
 The c# model, isn't supporting virutal.
 
-Example of usage:
+**> Example of usage:**
 First one, you need develop your stored procedure, like this:
 
 `Select a.Id, a.Store, b.price as Price, c.quantity as Quantity, d.LastUpdate as Updated` .... (you can add more operation, like GROUP BY, ORDER BY, WHERE, INNER JOIN, etc),
 the most important are the column name results.
-
 
 For this case, you need create a model similar to:
 
@@ -30,11 +29,11 @@ Now, you develop the structure to send the parameter values to your stored proce
 
 `public class MyRepository`
 `{`
-	`public List<MyProductModel> GetAllMyProducts()`
-	`{`
-        	`private List<Generic> _generic;`
+    `public List<MyProductModel> GetAllMyProducts()`
+    `{`
+            `private List<Generic> _generic;`
 
-        	`_generic = new List<Generic>`
+            `_generic = new List<Generic>`
                                 `{`
                                     `new Generic`
                                         `{`
@@ -50,12 +49,9 @@ Now, you develop the structure to send the parameter values to your stored proce
                                         `}`
                                 `};`
         
-        	`return DataReaderT.ReadStoredProceadures<MyProductModel>(MyDbContextInstance, "dbo.GetAllTheProducts", _generic);`
-	`}`
-
-
-
-}
+            `return DataReaderT.ReadStoredProceadures<MyProductModel>(MyDbContextInstance, "dbo.GetAllTheProducts", _generic);`
+    `}`
+`}`
 
 
 **DataReaderT.ReadStoredProcedures takes 3 parameters:**
