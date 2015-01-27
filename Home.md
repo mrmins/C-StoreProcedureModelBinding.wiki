@@ -6,6 +6,8 @@ Just now, the data types verified are:
 `Int16, Int32, Int34, string, date, datetime and bit.`
 The c# model, isn't supporting virutal.
 
+***
+
 **> Example of usage:**
 First one, you need develop your stored procedure, like this:
 
@@ -51,6 +53,8 @@ Now, you develop the structure to send the parameter values to your stored proce
     `}`
 `}`
 
+
+***
 
 **DataReaderT.ReadStoredProcedures takes 3 parameters:**
 _DbContextIntance_: It's an instance of your DataContext, is the type: System.Data.Entity.DbContext
